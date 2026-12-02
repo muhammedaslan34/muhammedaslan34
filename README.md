@@ -26,7 +26,7 @@ empowering individuals and businesses to build more with less.*
     <td colspan="2" width="100%" valign="top">
       <a href="https://hotelme.net/en"><img src="assets/screens/hotelme.png" alt="HotelMe — hospitality ecosystem" width="100%" /></a>
       <h4><a href="https://hotelme.net/en">HotelMe — hospitality ecosystem</a></h4>
-      One connected platform for hotels: hotel booking site, PMS (reservations, front desk, housekeeping), booking engine, channel manager, desktop app and HotelMe Social.<br/>
+      One connected platform for hotels: hotel booking site, PMS (reservations, front desk, housekeeping), booking engine, channel manager and desktop app.<br/>
       <sub>NestJS · React Router · Next.js · TypeScript · PostgreSQL · Electron</sub><br/><br/>
       <a href="https://hotelme.net/en"><img alt="Website" src="https://img.shields.io/badge/Website-0A66C2?style=flat-square&logo=googlechrome&logoColor=white"></a> <a href="https://github.com/muhammedaslan34/hotelme-pms-desktop-releases/releases/latest/download/HotelMe-PMS-Setup.exe"><img alt="PMS for Windows" src="https://img.shields.io/badge/PMS%20for%20Windows-0078D6?style=flat-square&logo=windows&logoColor=white"></a>
     </td>
@@ -49,12 +49,21 @@ empowering individuals and businesses to build more with less.*
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://wasla.pixeloud.com"><img src="assets/screens/wasla.jpg" alt="Wasla" width="100%" /></a>
+      <h4><a href="https://wasla.pixeloud.com">Wasla (وصلة)</a></h4>
+      Social media management platform — publishing &amp; scheduling, unified inbox (WhatsApp &amp; social channels), comments, contacts, knowledge base (RAG) and an AI agent.<br/>
+      <sub>NestJS · React · Vite · PostgreSQL · pgvector · Qdrant · BullMQ · OpenAI / Gemini</sub><br/><br/>
+      <a href="https://wasla.pixeloud.com"><img alt="Website" src="https://img.shields.io/badge/Website-0A66C2?style=flat-square&logo=googlechrome&logoColor=white"></a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://pixeloud.com"><img src="assets/screens/pixeloud.jpg" alt="Pixeloud Platform" width="100%" /></a>
       <h4><a href="https://pixeloud.com">Pixeloud Platform</a></h4>
       All-in-one business platform — CRM, sales pipeline, projects, proposals, contracts, invoices, finance, storefront and blog.<br/>
       <sub>Next.js · Hono · Bun · PostgreSQL · Redis</sub><br/><br/>
       <a href="https://pixeloud.com"><img alt="Website" src="https://img.shields.io/badge/Website-0A66C2?style=flat-square&logo=googlechrome&logoColor=white"></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://www.stockpik.net"><img src="assets/screens/stockpik.png" alt="StockPik" width="100%" /></a>
       <h4><a href="https://www.stockpik.net">StockPik</a></h4>
@@ -71,8 +80,8 @@ empowering individuals and businesses to build more with less.*
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[HotelMe Ecosystem](https://hotelme.net)** | One connected platform: **PMS** (reservations, front desk, housekeeping), **booking engine**, **channel manager**, **desktop app** and **HotelMe Social** | NestJS · React Router · Next.js · TypeScript · PostgreSQL · Electron |
-| **HotelMe Social** | Social media platform connecting hotels, guests and travel content — part of the HotelMe ecosystem | Next.js · TypeScript |
+| **[HotelMe Ecosystem](https://hotelme.net)** | One connected platform: **PMS** (reservations, front desk, housekeeping), **booking engine**, **channel manager** and **desktop app** | NestJS · React Router · Next.js · TypeScript · PostgreSQL · Electron |
+| **[Wasla](https://wasla.pixeloud.com)** | Social media management platform — publishing, unified inbox, comments, knowledge base and AI agent | NestJS · React · PostgreSQL · Qdrant · BullMQ |
 | **[Deviloop](https://github.com/muhammedaslan34/deviloop-releases)** | Run, monitor and orchestrate AI coding agents from one desktop workspace | Rust · Tauri |
 | **AI Meeting Intelligence** | Transcribes meetings and turns them into summaries, decisions and action items | TypeScript · Rust · AI/LLMs |
 | **[Pixeloud](https://pixeloud.com)** | Internal platform powering PIXELOUD's consulting work | Next.js · TypeScript |
@@ -141,7 +150,8 @@ empowering individuals and businesses to build more with less.*
 ### 💼 Currently
 
 - 🏢 Founder of **PIXELOUD LTD** and Technical Lead at **DP MENA**, serving clients across Saudi Arabia & the MENA region
-- 🏨 Building the full **HotelMe** ecosystem — PMS, booking engine, channel manager and HotelMe Social
+- 🏨 Building the full **HotelMe** ecosystem — PMS, booking engine and channel manager
+- 💬 Building **Wasla**, a social media management platform with an AI agent
 - 🤖 Building AI agents and AI-powered developer tools
 - ☁️ Running production workloads on Oracle Cloud, Hetzner & Coolify
 - 📍 Istanbul, Türkiye · 🗣️ English · Arabic · Turkish
