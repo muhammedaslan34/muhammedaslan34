@@ -44,7 +44,7 @@ empowering individuals and businesses to build more with less.*
       <sub>stockpik.net</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/muhammedaslan34/deviloop-releases"><img src="https://opengraph.githubassets.com/1/muhammedaslan34/deviloop-releases" alt="Deviloop" width="100%" /></a>
+      <a href="https://github.com/muhammedaslan34/deviloop-releases"><img src="assets/screens/deviloop.svg" alt="Deviloop" width="100%" /></a>
       <h4><a href="https://github.com/muhammedaslan34/deviloop-releases">Deviloop</a></h4>
       Desktop workspace for running and managing AI coding agents, with an Android companion app.<br/>
       <sub>Rust · Tauri</sub>
