@@ -33,7 +33,7 @@ empowering individuals and businesses to build more with less.*
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/muhammedaslan34/deviloop-releases/releases/latest"><img src="assets/screens/deviloop.jpg" alt="Deviloop" width="100%" /></a>
+      <a href="https://github.com/muhammedaslan34/deviloop-releases/releases/latest"><img src="assets/screens/deviloop-site.jpg" alt="Deviloop" width="100%" /></a>
       <h4><a href="https://github.com/muhammedaslan34/deviloop-releases/releases/latest">Deviloop</a></h4>
       Desktop workspace for running and managing AI coding agents — Claude Code, Codex, Antigravity, OpenCode — with an Android companion app.<br/>
       <sub>Rust · Tauri</sub><br/><br/>
