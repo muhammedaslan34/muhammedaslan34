@@ -43,9 +43,6 @@ from hotel management systems to cross-platform desktop apps written in Rust and
 
 <sub>Last 12 months</sub>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=muhammedaslan34&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=transparent" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammedaslan34&layout=compact&langs_count=8&hide_border=true&theme=transparent" />
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammedaslan34&hide_border=true&theme=transparent" />
 
 </div>
