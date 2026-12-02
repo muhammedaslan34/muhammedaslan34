@@ -23,36 +23,49 @@ empowering individuals and businesses to build more with less.*
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://hotelme.net"><img src="assets/screens/hotelme.png" alt="HotelMe" width="100%" /></a>
-      <h4><a href="https://hotelme.net">HotelMe</a></h4>
-      A complete hospitality ecosystem — PMS, booking engine, channel manager, desktop app and a social platform for hotels and guests.<br/>
-      <sub>NestJS · React Router · Next.js · PostgreSQL · Electron</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://pixeloud.com"><img src="assets/screens/pixeloud.png" alt="Pixeloud" width="100%" /></a>
-      <h4><a href="https://pixeloud.com">Pixeloud</a></h4>
-      Digital consulting platform — CRM, tasks, meeting intelligence, mailbox &amp; calendar integrations.<br/>
-      <sub>Next.js · TypeScript</sub>
+    <td colspan="2" width="100%" valign="top">
+      <a href="https://hotelme.net/en"><img src="assets/screens/hotelme.png" alt="HotelMe — hospitality ecosystem" width="100%" /></a>
+      <h4><a href="https://hotelme.net/en">HotelMe — hospitality ecosystem</a></h4>
+      One connected platform for hotels: hotel booking site, PMS (reservations, front desk, housekeeping), booking engine, channel manager, desktop app and HotelMe Social.<br/>
+      <sub>NestJS · React Router · Next.js · TypeScript · PostgreSQL · Electron</sub><br/><br/>
+      <a href="https://hotelme.net/en"><img alt="Website" src="https://img.shields.io/badge/Website-0A66C2?style=flat-square&logo=googlechrome&logoColor=white"></a> <a href="https://github.com/muhammedaslan34/hotelme-pms-desktop-releases/releases/latest/download/HotelMe-PMS-Setup.exe"><img alt="PMS for Windows" src="https://img.shields.io/badge/PMS%20for%20Windows-0078D6?style=flat-square&logo=windows&logoColor=white"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/muhammedaslan34/deviloop-releases/releases/latest"><img src="assets/screens/deviloop.jpg" alt="Deviloop" width="100%" /></a>
+      <h4><a href="https://github.com/muhammedaslan34/deviloop-releases/releases/latest">Deviloop</a></h4>
+      Desktop workspace for running and managing AI coding agents — Claude Code, Codex, Antigravity, OpenCode — with an Android companion app.<br/>
+      <sub>Rust · Tauri</sub><br/><br/>
+      <a href="https://github.com/muhammedaslan34/deviloop-releases/releases/latest"><img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white"></a> <a href="https://github.com/muhammedaslan34/deviloop-releases/releases/latest"><img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://dsync.pixeloud.com"><img src="assets/screens/dsync.jpg" alt="dsync" width="100%" /></a>
+      <h4><a href="https://dsync.pixeloud.com">dsync</a></h4>
+      Send text, files and folders between your computers and phone, share the clipboard and control another screen — end-to-end encrypted.<br/>
+      <sub>Go · Wails</sub><br/><br/>
+      <a href="https://dsync.pixeloud.com"><img alt="Website" src="https://img.shields.io/badge/Website-0A66C2?style=flat-square&logo=googlechrome&logoColor=white"></a> <a href="https://github.com/muhammedaslan34/dsync/releases/latest"><img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white"></a> <a href="https://github.com/muhammedaslan34/dsync/releases/latest"><img alt="macOS" src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white"></a> <a href="https://github.com/muhammedaslan34/dsync/releases/latest"><img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"></a> <a href="https://github.com/muhammedaslan34/dsync/releases/latest"><img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"></a> <a href="https://github.com/muhammedaslan34/dsync/releases/latest"><img alt="iOS" src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white"></a> <a href="https://github.com/muhammedaslan34/dsync"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://pixeloud.com"><img src="assets/screens/pixeloud.jpg" alt="Pixeloud Platform" width="100%" /></a>
+      <h4><a href="https://pixeloud.com">Pixeloud Platform</a></h4>
+      All-in-one business platform — CRM, sales pipeline, projects, proposals, contracts, invoices, finance, storefront and blog.<br/>
+      <sub>Next.js · Hono · Bun · PostgreSQL · Redis</sub><br/><br/>
+      <a href="https://pixeloud.com"><img alt="Website" src="https://img.shields.io/badge/Website-0A66C2?style=flat-square&logo=googlechrome&logoColor=white"></a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://www.stockpik.net"><img src="assets/screens/stockpik.png" alt="StockPik" width="100%" /></a>
       <h4><a href="https://www.stockpik.net">StockPik</a></h4>
       Commercial product by PIXELOUD.<br/>
-      <sub>stockpik.net</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/muhammedaslan34/deviloop-releases"><img src="assets/screens/deviloop.svg" alt="Deviloop" width="100%" /></a>
-      <h4><a href="https://github.com/muhammedaslan34/deviloop-releases">Deviloop</a></h4>
-      Desktop workspace for running and managing AI coding agents, with an Android companion app.<br/>
-      <sub>Rust · Tauri</sub>
+      <sub>stockpik.net</sub><br/><br/>
+      <a href="https://www.stockpik.net"><img alt="Website" src="https://img.shields.io/badge/Website-0A66C2?style=flat-square&logo=googlechrome&logoColor=white"></a>
     </td>
   </tr>
 </table>
 
-<sub>Screenshots are refreshed automatically every week by GitHub Actions.</sub>
+<sub>Website screenshots refresh automatically every week via GitHub Actions; app screenshots come from the products themselves (demo data).</sub>
 
 ### 🚀 Current projects
 

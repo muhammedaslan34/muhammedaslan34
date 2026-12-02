@@ -3,8 +3,7 @@ import { chromium } from "playwright";
 import { mkdir } from "node:fs/promises";
 
 const sites = {
-  hotelme: "https://hotelme.net",
-  pixeloud: "https://pixeloud.com",
+  hotelme: "https://hotelme.net/en",
   stockpik: "https://www.stockpik.net",
 };
 
