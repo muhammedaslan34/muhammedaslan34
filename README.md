@@ -97,9 +97,9 @@ empowering individuals and businesses to build more with less.*
 
 | 🟩 Contributions | 🔀 Pull requests merged | 📦 New repositories | 🛠️ Original projects |
 |:---:|:---:|:---:|:---:|
-| **11,500+** | **1,300+** | **40+** | **26+** |
+| **344** | **4** | **41** | **27** |
 
-<sub>Updated automatically by GitHub Actions</sub>
+<sub>Last 12 months · updated automatically on 2026-12-02</sub>
 
 </div>
 <!-- STATS:END -->
